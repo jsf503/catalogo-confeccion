@@ -1,0 +1,2206 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html; charset=UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<style>
+          body { background-color: #f4f1ea; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+          
+          .producto-card { 
+            background: white; 
+            border-radius: 12px; 
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+            padding: 15px;
+          }
+
+          .img-container-side {
+            width: 100%;
+            height: 450px; 
+            background-color: #f8f9fa;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 15px;
+          }
+
+          .img-side { 
+            max-width: 100%; 
+            max-height: 100%; 
+            object-fit: contain; 
+            padding: 5px;
+          }
+          
+          /* Estilos de Tabla */
+          .tabla-stock { border-collapse: separate; border-spacing: 4px; width: auto; margin-top: 10px; }
+          .tabla-stock th { 
+            text-align: center; font-size: 0.8rem; font-weight: bold; border-bottom: 2px solid #555; 
+            padding-bottom: 5px; color: #333; min-width: 50px; 
+          }
+          .tabla-stock td { padding: 1px; vertical-align: middle; min-width: 50px; }
+
+          .input-color { background: #fff; border: 1px solid #bbb; border-radius: 4px; padding: 5px 10px; font-size: 0.85rem; width: 100%; max-width: 180px; text-transform: uppercase; font-weight: bold; color: #333; }
+          .val-box { background: #7d1d3f; color: white; border-radius: 4px; padding: 5px; text-align: center; font-weight: bold; min-height: 35px; display: flex; align-items: center; justify-content: center; font-size: 1rem; }
+          .val-empty { background: #f0f0f0; border: 1px solid #ddd; border-radius: 4px; min-height: 35px; }
+          .total-box { background: #a50000; color: white; border-radius: 4px; padding: 5px 10px; text-align: right; font-weight: bold; min-width: 70px; font-size: 0.9rem; }
+          
+          h2 { font-size: 1.5rem; color: #111; margin-bottom: 5px; }
+
+          /* AJUSTES ESPECÍFICOS PARA MÓVIL (iPhone 16) */
+          @media (max-width: 768px) {
+            .img-container-side { height: 350px; } /* Imagen un poco más pequeña en móvil para no ocupar toda la pantalla */
+            .info-side { padding-left: 0; text-align: center; }
+            .tabla-stock { margin-left: auto; margin-right: auto; }
+            .input-color { max-width: 100%; margin-bottom: 5px; text-align: center; }
+            h2 { font-size: 1.3rem; }
+            .table-responsive { border: none; }
+          }
+        </style>
+</head>
+<body>
+<div class="container-fluid py-4">
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27889.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Tom Sobre Tom</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26026 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">44</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERDE</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">7</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27890.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Bermuda Lacoste Tactel</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26027 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">61</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="val-box">24</div>
+</td><td>
+<div class="val-box">20</div>
+</td><td>
+<div class="total-box">115</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERDE</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">2</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO CLARO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">49</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">-4</div>
+</td><td>
+<div class="val-box">12</div>
+</td><td>
+<div class="total-box">95</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Blanco</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">8</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">34</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">ROYAL</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">-2</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">4</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">29</div>
+</td><td>
+<div class="val-box">19</div>
+</td><td>
+<div class="val-box">12</div>
+</td><td>
+<div class="total-box">140</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">AZUL BB</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">33</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27892.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Polo Lacoste B&aacute;sicas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26029 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">ROYAL</div>
+</td><td>
+<div class="val-box">16</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">13</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">183</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="val-box">-1</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">-1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">102</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">BANDEIRA</div>
+</td><td>
+<div class="val-box">17</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">173</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">19</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">201</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Blanco</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">-3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">77</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">13</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">138</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">14</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">-2</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">149</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27903.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste 3D</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26040 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">20</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">22</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">11</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="total-box">21</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">21</div>
+</td><td>
+<div class="val-box">20</div>
+</td><td>
+<div class="val-box">22</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">50</div>
+</td><td>
+<div class="total-box">307</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Blanco</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">27</div>
+</td><td>
+<div class="val-box">34</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">13</div>
+</td><td>
+<div class="total-box">74</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27907.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Cueca Tommy B&aacute;sicas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26044 | Tommy</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>L</th><th>XL</th><th>2X</th><th>3X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">CINZA</div>
+</td><td>
+<div class="val-box">27</div>
+</td><td>
+<div class="val-box">33</div>
+</td><td>
+<div class="val-box">9</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">69</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">34</div>
+</td><td>
+<div class="val-box">57</div>
+</td><td>
+<div class="val-box">89</div>
+</td><td>
+<div class="val-box">47</div>
+</td><td>
+<div class="total-box">227</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">21</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">24</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">46</div>
+</td><td>
+<div class="val-box">57</div>
+</td><td>
+<div class="val-box">20</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">123</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">30</div>
+</td><td>
+<div class="val-box">37</div>
+</td><td>
+<div class="val-box">37</div>
+</td><td>
+<div class="val-box">26</div>
+</td><td>
+<div class="total-box">130</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27908.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Cueca Lacoste B&aacute;sicas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26045 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>XL</th><th>2X</th><th>3X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">CINZA</div>
+</td><td>
+<div class="val-box">72</div>
+</td><td>
+<div class="val-box">60</div>
+</td><td>
+<div class="val-box">17</div>
+</td><td>
+<div class="total-box">149</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">9</div>
+</td><td>
+<div class="val-box">25</div>
+</td><td>
+<div class="val-box">53</div>
+</td><td>
+<div class="total-box">87</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Blanco</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">16</div>
+</td><td>
+<div class="val-box">19</div>
+</td><td>
+<div class="total-box">35</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">7</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">AZUL BB</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="total-box">3</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27909.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Cueca Kalvim Klein B&aacute;sicas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26046 | Kalvim Klein</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>L</th><th>XL</th><th>2X</th><th>3X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">CINZA</div>
+</td><td>
+<div class="val-box">42</div>
+</td><td>
+<div class="val-box">100</div>
+</td><td>
+<div class="val-box">153</div>
+</td><td>
+<div class="val-box">148</div>
+</td><td>
+<div class="total-box">443</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">5</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">TURQUESA</div>
+</td><td>
+<div class="val-box">16</div>
+</td><td>
+<div class="val-box">21</div>
+</td><td>
+<div class="val-box">37</div>
+</td><td>
+<div class="val-box">37</div>
+</td><td>
+<div class="total-box">111</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">BANDEIRA</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">1</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">11</div>
+</td><td>
+<div class="val-box">8</div>
+</td><td>
+<div class="total-box">24</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">11</div>
+</td><td>
+<div class="total-box">16</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Blanco</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">17</div>
+</td><td>
+<div class="val-box">13</div>
+</td><td>
+<div class="total-box">35</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERDE CLARO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="total-box">15</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27923.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Polo Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #5 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="total-box">30</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27938.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Polo Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #07 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="total-box">70</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="total-box">60</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="total-box">50</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">BANDEIRA</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27939.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #206 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>M</th><th>L</th><th>XL</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27941.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #225 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="total-box">83</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">30</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27947.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #226 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">11</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="total-box">41</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27951.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #232 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>M</th><th>L</th><th>XL</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">13</div>
+</td><td>
+<div class="val-box">19</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="total-box">42</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27952.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #239 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">58</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27955.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26092 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>L</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">8</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27958.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #248 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">21</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27959.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #249 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">14</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">22</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27960.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #250 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">38</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27962.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #224 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">19</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">198</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">33</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27967.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #255 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">16</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">8</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">177</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">VERMELHO</div>
+</td><td>
+<div class="val-box">9</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">98</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27968.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #256 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">38</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">37</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">18</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">29</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27988.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Polo Lacoste B&aacute;sicas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26125 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">9</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">ROYAL</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">15</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">BANDEIRA</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">60</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27989.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Polo Lacoste Tom Sobre Tom</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #26126 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">10</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27990.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #282 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">9</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">99</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">17</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">65</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27991.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #265 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">12</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">59</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">5</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">44</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">5</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">42</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27992.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #269 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Total</th>
+</tr>
+</thead>
+<tbody></tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27993.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #267 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">104</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">17</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">178</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">66</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">18</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="total-box">190</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27994.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #281 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">28</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">48</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">67</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">19</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/?" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #283 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">63</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">75</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">8</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">49</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">10</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">6</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">110</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+<div class="producto-card">
+<div class="row align-items-center">
+<div class="col-12 col-md-4">
+<div class="img-container-side">
+<img src="fotos/27998.png" class="img-side" onerror="this.src='https://via.placeholder.com/400x400?text=Sin+Foto';"></div>
+</div>
+<div class="col-12 col-md-8 info-side">
+<h2 class="fw-bold">Camiseta Lacoste Estampadas</h2>
+<p class="text-muted text-uppercase small mb-2">
+                    CORTE: #286 | Lacoste</p>
+<div class="table-responsive">
+<table class="tabla-stock">
+<thead>
+<tr>
+<th>Color</th><th>Grd</th><th>M</th><th>L</th><th>XL</th><th>2X</th><th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<div class="input-color">MARINHO</div>
+</td><td>
+<div class="val-box">9</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">7</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">104</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">Preto</div>
+</td><td>
+<div class="val-box">17</div>
+</td><td>
+<div class="val-box">3</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">178</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">MUSGO</div>
+</td><td>
+<div class="val-box">12</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-empty"></div>
+</td><td>
+<div class="total-box">125</div>
+</td>
+</tr>
+<tr>
+<td>
+<div class="input-color">OFF</div>
+</td><td>
+<div class="val-box">11</div>
+</td><td>
+<div class="val-box">2</div>
+</td><td>
+<div class="val-box">4</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="val-box">1</div>
+</td><td>
+<div class="total-box">118</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
